@@ -9,7 +9,7 @@ A free Windows app that works like an old-fashioned chord organ. Press one round
 ## What it does
 
 - **21 chord buttons.** Seven chords (C, G, D, A, E, F and B-flat), each in three flavours: major (happy), minor (sad) and seventh (bluesy). Press one and the rhythm plays in that chord.
-- **Rhythms.** About 20 built-in rhythms such as Rock, Bossa, Samba, Waltz, Polka, Swing, Jazz, House, Boom Bap and Break Beat, plus two recorded loops (Bouncy Strum and Easy 92). You can change the tempo of each one.
+- **Rhythms.** About 20 built-in rhythms such as Rock, Bossa, Samba, Waltz, Polka, Swing, Jazz, House, Boom Bap and Break Beat, plus five recorded loops made with Suno (Bouncy Strum, Easy 92, Circuit, Disco and Funk Rock). You can change the tempo of each one.
 - **Melody keys.** Play a tune with the mouse, your computer keyboard or a MIDI keyboard. Six sounds, including organ, trumpet, flute and electric piano.
 - **Easy Mode.** The white keys only play notes that fit the chord, so you can't hit a wrong note. The black keys change chords (right-click one to pick a different chord).
 - **Chord Chain.** Line up chords in a row and the organ plays through them by itself.
@@ -51,7 +51,7 @@ Then run `out\ChordOrganSkin.exe`.
 - `ChordOrgan` – the Windows app (WinUI 3): window, keys, Chain window, Settings, skin loader.
 - `ChordOrgan.Core` – sound engine, rhythms, chords, recording, MIDI input and the local AI control server.
 - `ChordOrgan.Tool` – a small command-line helper used for testing.
-- `Content\Styles` – the recorded rhythm loops (one WAV per chord).
+- `Content\Styles` – the recorded rhythm loops (one WAV per chord, plus an optional rhythm.json with name and tempo).
 - `ChordOrgan\Assets\Skin` – the Vintage artwork and plain placeholder art.
 - `DemoSongs` – demo songs you can copy into `Documents\Chord Organ Songs`.
 
