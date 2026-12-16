@@ -1,0 +1,26 @@
+# Build output
+bin/
+obj/
+_publish/
+publish/
+_backup*/
+_test/
+_*test/
+_perftools/
+_incoming/
+*.zip
+
+# IDE and user settings
+.vs/
+.vscode/
+*.user
+*.suo
+*.rsuser
+settings.json
+skin.json
+
+# Logs, recordings and scratch files
+*.log
+log.txt
+Recordings/
+_*.png

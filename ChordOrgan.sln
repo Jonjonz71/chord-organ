@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ChordOrgan.Core", "ChordOrgan.Core\ChordOrgan.Core.csproj", "{B5DFE392-94C0-4E02-AD00-2E9A7326A5AB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ChordOrgan", "ChordOrgan\ChordOrgan.csproj", "{985C1682-9621-4E9F-B5BF-0A5FBC610CCC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ChordOrgan.Tool", "ChordOrgan.Tool\ChordOrgan.Tool.csproj", "{2DD15C70-DC8A-4F8A-AD84-DBC4C600FBB2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B5DFE392-94C0-4E02-AD00-2E9A7326A5AB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B5DFE392-94C0-4E02-AD00-2E9A7326A5AB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B5DFE392-94C0-4E02-AD00-2E9A7326A5AB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B5DFE392-94C0-4E02-AD00-2E9A7326A5AB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{985C1682-9621-4E9F-B5BF-0A5FBC610CCC}.Debug|Any CPU.ActiveCfg = Debug|x64
+		{985C1682-9621-4E9F-B5BF-0A5FBC610CCC}.Debug|Any CPU.Build.0 = Debug|x64
+		{985C1682-9621-4E9F-B5BF-0A5FBC610CCC}.Release|Any CPU.ActiveCfg = Release|x64
+		{985C1682-9621-4E9F-B5BF-0A5FBC610CCC}.Release|Any CPU.Build.0 = Release|x64
+		{2DD15C70-DC8A-4F8A-AD84-DBC4C600FBB2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2DD15C70-DC8A-4F8A-AD84-DBC4C600FBB2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2DD15C70-DC8A-4F8A-AD84-DBC4C600FBB2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2DD15C70-DC8A-4F8A-AD84-DBC4C600FBB2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,18 @@
+Chord Organ (Vintage) - Copyright (C) 2026 John Jones
+Licensed under the GNU General Public License v3.0 (see LICENSE).
+
+Chord Organ uses these third-party components. All of them have licenses that are compatible with the GPL v3:
+
+- NAudio 2.2.1 (https://github.com/naudio/NAudio)
+  MIT License, Copyright (c) Mark Heath & contributors
+
+- Windows App SDK / WinUI 3 1.6 (https://github.com/microsoft/WindowsAppSDK)
+  MIT License, Copyright (c) Microsoft Corporation.
+  Includes the Microsoft Edge WebView2 runtime loader (Microsoft.Web.WebView2), BSD-style license, Copyright (c) Microsoft Corporation.
+
+- .NET 8 runtime (https://github.com/dotnet/runtime) and C#/WinRT projections (https://github.com/microsoft/CsWinRT)
+  MIT License, Copyright (c) .NET Foundation and Contributors / Microsoft Corporation.
+
+- Microsoft.Windows.SDK.BuildTools - used only while building; not part of the app.
+
+Chord grooves were made with Suno (Pro plan) for John Jones.
